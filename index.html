@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Infinity Hub - Free online tools for everyone.">
+    <meta name="theme-color" content="#101827">
+    <title>Infinity Hub | Tools for Everyone</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="#" class="brand">
+        <span class="logo">∞</span>
+        <span>INFINITY <b>HUB</b></span>
+    </a>
+
+    <nav class="nav-links">
+        <a href="#home" data-fa="خانه" data-en="Home">Home</a>
+        <a href="#tools" data-fa="ابزارها" data-en="Tools">Tools</a>
+        <a href="#about" data-fa="درباره ما" data-en="About">About</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button id="languageBtn" class="control-btn">FA</button>
+        <button id="themeBtn" class="control-btn" aria-label="Change theme">☾</button>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+
+            <span class="eyebrow"
+                data-fa="یک دنیای جدید از ابزارهای دیجیتال"
+                data-en="A new world of digital tools">
+                A new world of digital tools
+            </span>
+
+            <h1>
+                <span data-fa="همه ابزارها،" data-en="All your tools,">All your tools,</span>
+                <span class="gradient-text"
+                    data-fa="در یک مکان."
+                    data-en="in one place.">in one place.</span>
+            </h1>
+
+            <p data-fa="به اینفینیتی هاب خوش آمدید. مجموعه‌ای از ابزارهای کاربردی، سریع و رایگان برای همه."
+               data-en="Welcome to Infinity Hub. A collection of useful, fast and free tools for everyone.">
+                Welcome to Infinity Hub. A collection of useful, fast and free tools for everyone.
+            </p>
+
+            <a href="#tools" class="primary-btn">
+                <span data-fa="کاوش ابزارها" data-en="Explore Tools">Explore Tools</span>
+                <span>→</span>
+            </a>
+        </div>
+
+        <div class="hero-visual">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="infinity-symbol">∞</div>
+            <div class="floating-card card-one">⚡ Fast</div>
+            <div class="floating-card card-two">🌍 Global</div>
+            <div class="floating-card card-three">✦ Free</div>
+        </div>
+    </section>
+
+    <!-- TOOLS -->
+    <section class="tools-section" id="tools">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-tag"
+                    data-fa="مرکز ابزارها"
+                    data-en="TOOL CENTER">TOOL CENTER</span>
+
+                <h2 data-fa="چه کاری می‌خواهید انجام دهید؟"
+                    data-en="What do you want to do?">
+                    What do you want to do?
+                </h2>
+            </div>
+
+            <span class="tool-count" id="toolCount">06 TOOLS</span>
+        </div>
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search for a tool..."
+                data-placeholder-fa="نام ابزار را جست‌وجو کنید..."
+                data-placeholder-en="Search for a tool..."
+            >
+        </div>
+
+        <div class="categories">
+            <button class="category active" data-category="all"
+                data-fa="همه" data-en="All">All</button>
+
+            <button class="category" data-category="text"
+                data-fa="متن" data-en="Text">Text</button>
+
+            <button class="category" data-category="math"
+                data-fa="ریاضی" data-en="Math">Math</button>
+
+            <button class="category" data-category="developer"
+                data-fa="برنامه‌نویسی" data-en="Developer">Developer</button>
+
+            <button class="category" data-category="security"
+                data-fa="امنیت آموزشی" data-en="Security">Security</button>
+        </div>
+
+        <div class="tools-grid" id="toolsGrid">
+
+            <article class="tool-card" id="calculatorCard"
+                data-category="math"
+                data-search="calculator ماشین حساب">
+
+                <div class="tool-icon purple">🧮</div>
+
+                <span class="tool-status"
+                    data-fa="فعال" data-en="Available">Available</span>
+
+                <h3 data-fa="ماشین حساب" data-en="Calculator">Calculator</h3>
+
+                <p data-fa="محاسبات ریاضی خود را آسان انجام دهید."
+                   data-en="Perform mathematical calculations easily.">
+                    Perform mathematical calculations easily.
+                </p>
+
+                <span class="card-arrow">↗</span>
+            </article>
+
+            <article class="tool-card"
+                data-category="text"
+                data-search="text tools ابزار متن word counter">
+
+                <div class="tool-icon blue">📝</div>
+                <span class="tool-status" data-fa="به‌زودی" data-en="Coming soon">Coming soon</span>
+
+                <h3 data-fa="ابزار متن" data-en="Text Tools">Text Tools</h3>
+
+                <p data-fa="شمارش کلمات و مدیریت متن."
+                   data-en="Count words and manage your text.">
+                    Count words and manage your text.
+                </p>
+
+                <span class="card-arrow">↗</span>
+            </article>
+
+            <article class="tool-card"
+                data-category="developer"
+                data-search="base64 encoder decoder کدگذاری">
+
+                <div class="tool-icon orange">⌘</div>
+                <span class="tool-status" data-fa="به‌زودی" data-en="Coming soon">Coming soon</span>
+
+                <h3 data-fa="ابزار Base64" data-en="Base64 Tools">Base64 Tools</h3>
+
+                <p data-fa="کدگذاری و رمزگشایی متون Base64."
+                   data-en="Encode and decode Base64 text.">
+                    Encode and decode Base64 text.
+                </p>
+
+                <span class="card-arrow">↗</span>
+            </article>
+
+            <article class="tool-card"
+                data-category="developer"
+                data-search="json formatter فرمت">
+
+                <div class="tool-icon green">{ }</div>
+                <span class="tool-status" data-fa="به‌زودی" data-en="Coming soon">Coming soon</span>
+
+                <h3 data-fa="فرمت‌کننده JSON" data-en="JSON Formatter">JSON Formatter</h3>
+
+                <p data-fa="ساختاردهی و مرتب‌سازی داده‌های JSON."
+                   data-en="Format and organize JSON data.">
+                    Format and organize JSON data.
+                </p>
+
+                <span class="card-arrow">↗</span>
+            </article>
+
+            <article class="tool-card"
+                data-category="security"
+                data-search="password checker بررسی رمز عبور">
+
+                <div class="tool-icon pink">🔐</div>
+                <span class="tool-status" data-fa="به‌زودی" data-en="Coming soon">Coming soon</span>
+
+                <h3 data-fa="بررسی رمز عبور" data-en="Password Checker">Password Checker</h3>
+
+                <p data-fa="آشنایی آموزشی با ویژگی‌های رمزهای عبور قوی."
+                   data-en="Learn about the characteristics of strong passwords.">
+                    Learn about the characteristics of strong passwords.
+                </p>
+
+                <span class="card-arrow">↗</span>
+            </article>
+
+            <article class="tool-card"
+                data-category="math"
+                data-search="unit converter تبدیل واحد">
+
+                <div class="tool-icon yellow">📐</div>
+                <span class="tool-status" data-fa="به‌زودی" data-en="Coming soon">Coming soon</span>
+
+                <h3 data-fa="تبدیل واحد" data-en="Unit Converter">Unit Converter</h3>
+
+                <p data-fa="تبدیل واحدهای مختلف اندازه‌گیری."
+                   data-en="Convert different measurement units.">
+                    Convert different measurement units.
+                </p>
+
+                <span class="card-arrow">↗</span>
+            </article>
+
+        </div>
+
+        <p class="no-results" id="noResults" hidden
+            data-fa="ابزاری پیدا نشد."
+            data-en="No tools found.">
+            No tools found.
+        </p>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+        <div class="about-content">
+            <span class="section-tag">ABOUT INFINITY HUB</span>
+
+            <h2 data-fa="تکنولوژی باید در دسترس همه باشد."
+                data-en="Technology should be accessible to everyone.">
+                Technology should be accessible to everyone.
+            </h2>
+
+            <p data-fa="ما در حال ساخت یک پلتفرم ساده و کاربردی هستیم تا ابزارهای دیجیتال را برای همه آسان‌تر کنیم."
+               data-en="We are building a simple and useful platform to make digital tools easier for everyone.">
+                We are building a simple and useful platform to make digital tools easier for everyone.
+            </p>
+        </div>
+
+        <div class="about-mark">∞</div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="calculator-modal" id="calculatorModal" hidden>
+        <div class="calculator-container">
+
+            <div class="calculator-header">
+                <div>
+                    <span class="section-tag">INFINITY HUB</span>
+                    <h2 data-fa="ماشین حساب" data-en="Calculator">Calculator</h2>
+                </div>
+
+                <button id="closeCalculator" class="close-calculator"
+                    aria-label="Close calculator">✕</button>
+            </div>
+
+            <div class="calculator-display">
+                <div id="calcExpression" aria-live="polite"></div>
+                <div id="calcResult" aria-live="polite">0</div>
+            </div>
+
+            <div class="calculator-buttons">
+
+                <button data-action="clear" class="calc-special">AC</button>
+                <button data-action="delete" class="calc-special">⌫</button>
+                <button data-action="percent" class="calc-special">%</button>
+                <button data-value="/" class="calc-operator">÷</button>
+
+                <button data-value="7">7</button>
+                <button data-value="8">8</button>
+                <button data-value="9">9</button>
+                <button data-value="*" class="calc-operator">×</button>
+
+                <button data-value="4">4</button>
+                <button data-value="5">5</button>
+                <button data-value="6">6</button>
+                <button data-value="-" class="calc-operator">−</button>
+
+                <button data-value="1">1</button>
+                <button data-value="2">2</button>
+                <button data-value="3">3</button>
+                <button data-value="+" class="calc-operator">+</button>
+
+                <button data-action="sign">±</button>
+                <button data-value="0">0</button>
+                <button data-value=".">.</button>
+                <button data-action="equals" class="calc-equals">=</button>
+
+            </div>
+
+            <p class="calculator-note"
+                data-fa="ماشین حساب Infinity Hub"
+                data-en="Infinity Hub Calculator">
+                Infinity Hub Calculator
+            </p>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <a href="#" class="brand">
+        <span class="logo">∞</span>
+        <span>INFINITY <b>HUB</b></span>
+    </a>
+
+    <p>
+        © 2026 Infinity Hub.
+        <span data-fa="تمامی حقوق محفوظ است."
+              data-en="All rights reserved.">All rights reserved.</span>
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
